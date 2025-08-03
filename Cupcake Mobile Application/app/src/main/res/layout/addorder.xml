@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/orderaddpage"
+    >
+
+    <LinearLayout
+        android:layout_width="409dp"
+        android:layout_height="729dp"
+        android:orientation="vertical"
+        tools:layout_editor_absoluteX="1dp"
+        tools:layout_editor_absoluteY="1dp">
+
+        <EditText
+            android:id="@+id/txtAddorderOderpage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Add Order"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/txtCategoryNameOderpage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Category Name"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/txtCupcakeNameOderpage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Cupcake Name"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/txtPriceOderpage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Price"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/txtQuantityOderpage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Quantity"
+            android:inputType="text" />
+
+        <Button
+            android:id="@+id/btnSearchOderpage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Search" />
+
+        <EditText
+            android:id="@+id/txtInvoiceOderpage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Invoice"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/txtBuyQuantityOderpage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="How Many"
+            android:inputType="text" />
+
+        <Button
+            android:id="@+id/btnBuyOderpage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Buy" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
